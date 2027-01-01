@@ -61,9 +61,9 @@
 #h(1cm)
 #github-info("Bi0T1N", green)
 
-#github-info(url: "https://github.com/Bi0T1N/typst-iconic-salmon-svg?tab=MIT-1-ov-file", "typst-iconic-salmon-svg's license", rgb("#ffcc00"))
+#github-info(url: "https://github.com/Bi0T1N/typst-iconic-salmon-svg?tab=MIT-1-ov-file", "typst-iconic-salmon-svg's license", rgb("#0dd3d3"))
 #h(1cm)
-#github-info(url: "https://github.com/Bi0T1N/typst-iconic-salmon-svg#usage", "typst-iconic-salmon-svg's usage", green)
+#github-info(url: "https://github.com/Bi0T1N/typst-iconic-salmon-svg#usage", "typst-iconic-salmon-svg's usage", blue)
 
 == GitLab
 #gitlab-info("Bi0T1N")
